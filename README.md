@@ -60,14 +60,6 @@ A Java desktop application that allows users to share files through a client-ser
 
 ---
 
-### 📖 Currently Learning
-
-- Full-stack web development
-- Machine learning and data science
-- Mobile application development
-
----
-
 ### 📫 Connect With Me
 
 - **GitHub:** [@christopherFern](https://github.com/christopherFern)
